@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy New Year 2027 — Family</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 10%,#65485b,transparent 38%),radial-gradient(circle at 85% 80%,#73503d,transparent 35%),#211b29;color:#fff2d8;font-family:Georgia,serif;min-height:100vh;text-align:center}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#f8dca2 1px,transparent 1px),radial-gradient(#fff 1px,transparent 1px);background-size:67px 67px,113px 113px}
+main{max-width:740px;margin:auto;padding:30px 18px 50px;position:relative}.k{font:11px Arial;letter-spacing:4px;color:#e8c68e;margin:15px}.sub{font:12px Arial;letter-spacing:2px;color:#e4c8a4}
+h1{font-size:clamp(38px,8vw,60px);font-weight:normal;margin:12px 0}.stage{height:310px;display:grid;place-items:center;perspective:1000px}
+.env{width:min(330px,84vw);height:220px;position:relative;cursor:pointer;transform-style:preserve-3d;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotateY(8deg) rotateZ(1deg)}}
+.base{position:absolute;inset:30px 0 0;background:linear-gradient(145deg,#f7dfbd,#c18b51);border-radius:8px;box-shadow:0 24px 55px #09071199}
+.base:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49%,#b57e48 50%,transparent 51%),linear-gradient(-32deg,transparent 49%,#bd8950 50%,transparent 51%);border-radius:8px}
+.flap{position:absolute;z-index:4;top:0;width:100%;height:125px;background:linear-gradient(145deg,#f9e6ca,#c99457);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s}
+.seal{position:absolute;z-index:5;left:50%;top:90px;transform:translateX(-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#f8d58b,#99602b);box-shadow:0 5px 14px #603b2b;color:#fff4d9;font-size:20px;transition:.4s}
+.letter{position:absolute;z-index:2;left:8%;width:84%;height:180px;bottom:8px;background:#fff8e9;color:#49372c;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:transform 1.1s .3s;box-shadow:0 5px 18px #24182a55}
+.letter strong{font-size:23px;font-weight:normal;color:#956333}.letter small{font:10px Arial;letter-spacing:2px;margin-top:10px}
+.env.open .flap{transform:rotateX(180deg)}.env.open .seal{opacity:0;transform:translateX(-50%) scale(.4)}.env.open .letter{transform:translateY(-135px)}
+.hint{font:11px Arial;letter-spacing:2px;color:#e8cba5;margin-top:-15px}
+.content{display:none}.content.show{display:block;animation:up .8s ease}@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.paper{background:linear-gradient(145deg,#fffaf1,#f0dfc7);color:#392b27;border:1px solid #d5b889;padding:clamp(25px,6vw,48px);box-shadow:0 20px 60px #09071166;text-align:left;position:relative}
+.paper:before{content:"";position:absolute;inset:9px;border:1px solid #d8c19c;pointer-events:none}
+.page{display:none}.page.active{display:block;animation:up .5s ease}.eyebrow{text-align:center;font:10px Arial;letter-spacing:3px;color:#a2764a}
+h2{text-align:center;font-size:clamp(28px,6vw,42px);font-weight:normal;color:#8d593b;margin:12px 0 20px}
+p{font-size:17px;line-height:1.8}.center{text-align:center}.names{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}.name{border:1px solid #d4b88e;padding:16px 6px;text-align:center;color:#855a3b;background:#fffaf2;font-size:19px}.name small{font:11px Arial;color:#7e6a59}
+.actions{display:flex;justify-content:center;gap:10px;margin-top:25px}.btn{border:1px solid #d9b779;background:#3c2b35;color:#fff1d4;border-radius:25px;padding:12px 23px;cursor:pointer;font:11px Arial;letter-spacing:1px;text-transform:uppercase}.btn.alt{background:transparent;color:#49372c}
+.progress{text-align:center;font:10px Arial;letter-spacing:2px;color:#9b744c;margin-top:20px}.foot{font:10px Arial;letter-spacing:2px;color:#e4c8a4;margin:24px}
+.spark{position:fixed;z-index:9;left:50%;top:40%;width:5px;height:5px;border-radius:50%;background:#f6d58d;pointer-events:none;animation:burst 1.7s forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+</style></head><body><div class="stars"></div><main>
+<div class="k">A LITTLE SOMETHING FOR THE FAMILY</div><h1>Happy New Year<br>2027</h1><div class="sub">A note filled with love, gratitude & wishes</div>
+<section id="opening"><div class="stage"><div class="env" id="env" role="button" tabindex="0" aria-label="Open family envelope">
+<div class="letter"><strong>A New Year Wish</strong><small>MADE WITH LOVE</small></div><div class="base"></div><div class="flap"></div><div class="seal">✦</div></div></div><div class="hint">TAP THE ENVELOPE TO OPEN</div></section>
+<section class="content" id="content"><div class="paper">
+<div class="page active"><div class="eyebrow">A FRESH CHAPTER BEGINS</div><h2>Happy New Year 2027!</h2><p class="center">To our wonderful family — Mausi, Mausaji and Jeevisha.</p><p>As a new year begins, I just want to send you all a little note filled with warm wishes. May this year bring our home more happiness, peaceful moments, laughter and countless reasons to smile.</p></div>
+<div class="page"><div class="eyebrow">A LITTLE THANK YOU</div><h2>Family makes it special</h2><p>Thank you for all the warmth, care, encouragement and lovely memories. Every get-together, every conversation and every little moment together makes family time special.</p><p>I'm grateful to have you all in my life, and I hope we make even more beautiful memories in the year ahead.</p></div>
+<div class="page"><div class="eyebrow">WISHING YOU THE BEST</div><h2>May 2027 bring…</h2><div class="names"><div class="name">Mausi<br><small>Happiness & good health</small></div><div class="name">Mausaji<br><small>Success & peace</small></div><div class="name">Jeevisha<br><small>Joy, confidence & bright moments</small></div></div><p class="center">May all three of you have a year full of good surprises, peaceful days and beautiful memories.</p></div>
+<div class="page"><div class="eyebrow">ONE LAST THING</div><h2>Here's to us ♡</h2><p class="center">No matter how busy life gets, I hope we always find time for each other, keep laughing together and stay close as a family.</p><p class="center">Wishing you all a beautiful, healthy and memorable 2027.</p><p class="center" style="margin-top:28px;color:#956333;font-size:21px">With lots of love,<br>Ishan ♡</p></div>
+<div class="actions"><button class="btn alt" id="prev" style="display:none">Back</button><button class="btn" id="next">Continue</button></div><div class="progress" id="progress">PAGE 1 OF 4</div></div></section>
+<div class="foot">A LITTLE FAMILY SURPRISE · 2027</div></main>
+<script>
+const env=document.getElementById('env'),opening=document.getElementById('opening'),content=document.getElementById('content');let opened=false,page=0;
+function openIt(){if(opened)return;opened=true;env.classList.add('open');setTimeout(()=>{opening.style.display='none';content.classList.add('show');for(let i=0;i<32;i++){let s=document.createElement('i');s.className='spark';s.style.setProperty('--x',(Math.random()*420-210)+'px');s.style.setProperty('--y',(Math.random()*330-165)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),1800)}},1450)}
+env.onclick=openIt;env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openIt()}};
+const pages=[...document.querySelectorAll('.page')],next=document.getElementById('next'),prev=document.getElementById('prev'),progress=document.getElementById('progress');
+function show(){pages.forEach((p,i)=>p.classList.toggle('active',i===page));prev.style.display=page?'inline-block':'none';next.textContent=page===3?'Read again':'Continue';progress.textContent=`PAGE ${page+1} OF 4`}
+next.onclick=()=>{page=page===3?0:page+1;show()};prev.onclick=()=>{page=Math.max(0,page-1);show()};
+</script></body></html>
